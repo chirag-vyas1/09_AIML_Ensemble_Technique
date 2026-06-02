@@ -1,0 +1,8 @@
+*.h5
+*.zip
+*.pkl
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
